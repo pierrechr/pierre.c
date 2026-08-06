@@ -23,7 +23,7 @@ __Proposition :__ Si $$\sqrt{I}$$ est maximal alors $$I$$ est primaire.
 
 _Preuve :_ Soit $$I$$ tel que $$\sqrt{I} = \mathfrak{m}$$ soit maximal. 
 Soient $$x, y \in R \mid xy \in I$$ et $$y \notin \mathfrak{m}$$, alors $$\mathfrak{m} + yR = R$$.
-D'où : $$\exists m \in \mathfrak{m}, r \in R \mid 1 = m + yr$$ et $$\exists n in \mathbb{N} \mid m^n \in I$$.
+D'où : $$\exists m \in \mathfrak{m}, r \in R \mid 1 = m + yr$$ et $$\exists n \in \mathbb{N} \mid m^n \in I$$.
 En particulier $$1 = 1^n = (m + yr)^n = m^n + ys$$, $$s \in R$$.
 Finalement $$x = x.1 = xm^n+s(xy) \in I \quad \square $$.
 
