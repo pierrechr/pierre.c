@@ -108,4 +108,3 @@ $$ I = 2R$$
 Avec $$\sqrt{2R} = \mathfrak{p}_2$$ et pourtant il n'y a pas de décomposition de $$2R$$ au sens du Théorème 2.18, i.e.
 
 $$\forall n \in \mathbb{N}, \quad I \neq \mathfrak{p}_2^n$$.
-
