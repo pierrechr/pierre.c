@@ -17,7 +17,7 @@ Soit $$R$$ un anneau commutatif, un idéal propre $$I$$ de $$R$$ est primaire si
 __Proposition :__ Si $$I$$ est primaire alors $$\sqrt{I}$$ est premier.
 
 La preuve élémentaire et sans difficulté est laissée au lecteur.
-Dans le cas où $$I$$ est primaire $$\sqrt{I} == \mathfrak{p}$$ est premier et on dit que $$I$$ est $$\mathfrak{p}$$-primaire.
+Dans le cas où $$I$$ est primaire $$\sqrt{I} = \mathfrak{p}$$ est premier et on dit que $$I$$ est $$\mathfrak{p}$$-primaire.
 
 __Proposition :__ Si $$\sqrt{I}$$ est maximal alors $$I$$ est primaire.
 
@@ -31,15 +31,15 @@ Finalement $$x = x.1 = xm^n+s(xy) \in I \quad \square $$.
 
 En suivant l'exposition faisant le lien entre le Théorème 2.14 et le Théorème 2.16, nous détaillons quelques points.
 
-Soit $$R$$ un sous-anneau d'un corps de nombres, $$I$$ un idéal inversible de $$R$$ et $$\mathfrak{p}$$ un idéal premier de $$R$$.
+Soit $$R$$ un sous-anneau d'un corps de nombres, $$I$$ un idéal inversible de $$R$$ et $$\mathfrak{p}$$ un idéal premier non nul de $$R$$.
 P. Stevenhagen défini $$I_{(\mathfrak{p})} = I_{\mathfrak{p}} \cap R$$ comme la partie $$\mathfrak{p}$$-primaire de $$I$$.
-
 Vérifions que $$I_{(\mathfrak{p})}$$ est $$\mathfrak{p}$$-primaire.
 
 En suivant la preuve du Théorème 2.14, $$\mathfrak{p}^nR_{\mathfrak{p}} \subset I_{\mathfrak{p}}$$ pour un certain $$n \in \mathbb{N}$$.
 En particulier $$\mathfrak{p}^nR_{\mathfrak{p}} \cap R \subset I_{\mathfrak{p}} \cap R = I_{(\mathfrak{p})}$$.
 Or $$\mathfrak{p}^nR_{\mathfrak{p}} \cap R = \mathfrak{p}^n$$  (voir [Exercice 6](https://math.stanford.edu/~conrad/210BPage/handouts/math210b-localization)).
-Donc $$\mathfrak{p}^n \subset I_{(\mathfrak{p})}$$, donc $$\mathfrak{p} \subset \sqrt{I_{(\mathfrak{p})}}$$, or $$\mathfrak{p}$$ est maximal puisque $$R$$ est de dimension de Krull $$1$$, i.e.  $$\mathfrak{p} = \sqrt{I_{(\mathfrak{p})}}$$.
+Donc $$\mathfrak{p}^n \subset I_{(\mathfrak{p})}$$, donc $$\mathfrak{p} \subset \sqrt{I_{(\mathfrak{p})}}$$. 
+Or $$\mathfrak{p}$$ est maximal puisque $$R$$ est de dimension de Krull $$1$$, i.e.  $$\mathfrak{p} = \sqrt{I_{(\mathfrak{p})}}$$.
 
 
 
@@ -49,41 +49,42 @@ Dans le cas où $$R$$ n'est pas de Dedekind, en suivant l'exposition du cours ci
 
 $$I = \bigcap_{I \subset \mathfrak{p}}  I_{(\mathfrak{p})} = \prod_{I \subset \mathfrak{p}}  I_{(\mathfrak{p})} $$
 
-De plus, pour tout idéal premier $$\mathfrak{p}$$ divisant $$I$$ on a $$\mathfrak{p}^n \subset I_{(\mathfrak{p})} \subset \mathfrak{p}$$ et pour tout premier $$\mathfrak{q}$$ différent de $$\mathfrak{p}$$ on a $$\mathfrak{p} + \mathfrak{q} = R$$ donc $$\mathfrak{p}^n + \mathfrak{q}^n = R$$ (il suffit de remarquer que $$R = (\mathfrak{p} + \mathfrak{q})^{2n}$$ est contenu dans $$\mathfrak{p}^n + \mathfrak{q}^n $$).
+De plus, pour tout idéal premier $$\mathfrak{p}$$ divisant $$I$$ on a $$\mathfrak{p}^n \subset I_{(\mathfrak{p})} \subset \mathfrak{p}$$ et pour tout premier $$\mathfrak{q}$$ différent de $$\mathfrak{p}$$ on a $$\mathfrak{p} + \mathfrak{q} = R$$ donc pour $$n$$ assez grand $$\mathfrak{p}^n + \mathfrak{q}^n = R$$ (il suffit de remarquer que $$R = (\mathfrak{p} + \mathfrak{q})^{2n}$$ est contenu dans $$\mathfrak{p}^n + \mathfrak{q}^n $$).
 Donc $$I_{(\mathfrak{p})} + I_{(\mathfrak{q})} = R$$.
 
 En particulier, dans le cas où $$R$$ est de Dedekind
 $$ I_{(\mathfrak{p})} = I_{\mathfrak{p}} \cap R = \mathfrak{p}^nR_{\mathfrak{p}} \cap R = \mathfrak{p}^n$$
 
-où on a utilisé le Théorème 2.17 puis [Exercice 6](https://math.stanford.edu/~conrad/210BPage/handouts/math210b-localization), ainsi $$v_{\mathfrak{p}}(I_{(\mathfrak{p})}) = n$ est bien défini.
+où on a utilisé le Théorème 2.17 puis [Exercice 6](https://math.stanford.edu/~conrad/210BPage/handouts/math210b-localization), ainsi $$v_{\mathfrak{p}}(I_{(\mathfrak{p})}) = n$$ est bien défini.
 
 
 # Cas des ordres non maximaux
 
-On exhibe une situation d'un idéal inversible dans anneau non intégralement clos pour lequel on donne la décomposition du Théorème 2.16 et en montrant qu'une décomposition de la forme donnée au Théorème 2.18 n'existe pas.
+On exhibe une situation d'un idéal inversible dans anneau non intégralement clos pour lequel on donne la décomposition du Théorème 2.16  mais pour lequel une décomposition de la forme donnée au Théorème 2.18 n'existe pas.
 
 Soit $$R = \mathbb{Z}[i\sqrt{5}]$$ l'ordre de conducteur $$2$$ dans l'anneau des entiers de $$\mathbb{K} = \mathbb{Q}(i\sqrt{5})$$.
 
-Soit $$\mathfrak{p}_2 = (2,1+i\sqrt{5}) = 2\mathbb{Z} + (1+i\sqrt{5})\mathbb{Z}$$ est un premier de $$R$$.
+Soit $$\mathfrak{p}_2 = (2,1+i\sqrt{5}) = 2\mathbb{Z} + (1+i\sqrt{5})\mathbb{Z}$$. 
+C'est un premier de $$R$$.
 En effet
 $$R \simeq \mathbb{Z}[X]/(X^2+5)$$
 Donc 
-$$R/\mathfrak{p}_2 \simeq \mathbb{Z}[X]/(X^2+5, 2, 1 + X) \simeq \mathbb{F}_2[X]$$
+$$R/\mathfrak{p}_2 \simeq \mathbb{Z}[X]/(X^2+5, 2, 1 + X) \simeq \mathbb{F}_2$$
 
 	
-__$$2R$$ est $$\mathfrak{p}_2$$-primaire.__
+__L'idéal $$2R$$ est $$\mathfrak{p}_2$$-primaire.__
 
 En effet,  d'après les isomorphismes 
 
 $$ R/2R \simeq \mathbb{Z}[X]/(X^2+1, 2) \simeq  \mathbb{F}_2[X]/((X+1)^2)$$
 
-L'anneau $$R/2R$$ contient comme unique premier $$\overline{(X+1)}$$, donc $$\textrm{Nil}(R/2R) = \overline{(X+1)}R$$.
+L'anneau $$R/2R$$ contient comme unique premier $$\overline{(X+1)}$$, donc $$\textrm{Nil}(R/2R) = \overline{(X+1)}R/2R$$.
 
-En notant $$\varphi : R \to R/2R \to \mathbb{Z}[X]/((X+1)^2, 2) $$, on a $$\sqrt{2R} = \varphi^{-1}(\sqrt{(0)})$$, i.e. $$\sqrt{2R} = \varphi^{-1}(2, 1+X) = \mathfrak{p}_2$$
+En notant $$\varphi : R \to R/2R \simeq \mathbb{Z}[X]/((X+1)^2, 2) $$, on a $$\sqrt{2R} = \varphi^{-1}(\sqrt{(0)})$$, i.e. $$\sqrt{2R} = \varphi^{-1}(2, 1+X) = \mathfrak{p}_2$$
 
 Donc $$\sqrt{2R}= \mathfrak{p}_2$$ est maximal, i.e. $$2R$$ est $$\mathfrak{p}_2$$-primaire.
 
-__$$2R$$ n'est pas une puissance de $$\mathfrak{p}_2$$.__
+__L'idéal $$2R$$ n'est pas une puissance de $$\mathfrak{p}_2$$.__
 
 Tout d'abord $$\mathfrak{p}_2^2 = 2\mathfrak{p}_2$$ car $$\mathfrak{p}_2^2 = (4, 2(1+i\sqrt{5}),(1+i\sqrt{5})^2) = (4, 2(1+i\sqrt{5}), 1+2i\sqrt{5}-5) = 2\mathfrak{p}_2 $$.
 On en déduit
@@ -104,12 +105,7 @@ Avec les notations du début de cette note, cela signifie que la décomposition 
 
 $$ I = 2R$$
 
-Avec $$\sqrt{2R} = \mathfrak{p}_2$$ et pourtant il n'y a pas de décomposition de $$2R$$ au sens du Théorème 2.18
+Avec $$\sqrt{2R} = \mathfrak{p}_2$$ et pourtant il n'y a pas de décomposition de $$2R$$ au sens du Théorème 2.18, i.e.
 
 $$\forall n \in \mathbb{N}, \quad I \neq \mathfrak{p}_2^n$$.
-
-
-
-
-
 
