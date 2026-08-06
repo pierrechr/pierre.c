@@ -74,7 +74,7 @@ $$R/\mathfrak{p}_2 \simeq \mathbb{Z}[X]/(X^2+5, 2, 1 + X) \simeq \mathbb{F}_2$$
 	
 __L'idéal $$2R$$ est $$\mathfrak{p}_2$$-primaire.__
 
-En effet,  d'après les isomorphismes 
+En effet,  d'après les isomorphismes suivants
 
 $$ R/2R \simeq \mathbb{Z}[X]/(X^2+1, 2) \simeq  \mathbb{F}_2[X]/((X+1)^2)$$
 
