@@ -98,7 +98,7 @@ The point at infinity of $E$ is denoted by $\mathcal{O}_E$.
 The condition $p \geq 5$ is not a restriction in our context since $p$ will usually be a large prime.
 \end{remark}
 
-\noindent \textbf{Automorphisms.} Let $E_1/\F_q$ and $E_2/\F_q$ be elliptic curves. 
+\noindent \textbf{Isomorphisms.} Let $E_1/\F_q$ and $E_2/\F_q$ be elliptic curves. 
 These curves may be seen over $\overline{\F_q}$, i.e. coefficients of equations defining $E_i$ may be seen as lying in $\overline{\F_q}$ instead of in $\F_q$.
 Every geometric isomorphism of elliptic curves $\phi/\overline{\F_q}$
 from $E_1/\overline{\F_q}$ to $E_2/\overline{\F_q}$ has an  affine part of the form 
@@ -106,7 +106,7 @@ from $E_1/\overline{\F_q}$ to $E_2/\overline{\F_q}$ has an  affine part of the f
  \phi(x,y) = (u^{\mkern1mu 2}x + r, u^{\mkern1mu 3}y + su^{\mkern1mu 2}x + t).
 \end{equation}
 for $u \in \overline{\F_q}^{\mkern1mu *}$, $r,s,t \in \overline{\F_q}$.
-The isomorphism $\psi/\F_q$ is said to be \textsl{defined over $\F_q$} or \textsl{rational} if $u,r,s,t \in \F_q$.
+The isomorphism $\phi/\F_q$ is said to be \textsl{defined over $\F_q$} or \textsl{rational} if $u,r,s,t \in \F_q$.
 
 \begin{proposition}\label{prop:auto}
 Let $E_i/\F_q$, $i \in \lbrace 1; 2 \rbrace$ be elliptic curves given by short Weierstrass equations
@@ -118,28 +118,29 @@ A geometric isomorphism $\phi$ from $E_1$ to $E_2$ is of the form
 This is included as a first step to fully understand isomorphisms in the quadratic twist case.
 
 \noindent Let $(x,y) \in E_1$ and $\phi$ as given by (\ref{morphism}).
-Applying $\phi$ to the equation of $E_1$ and expanding yields 
-\begin{align*}
-&y^2 = x^3 + a_1x + b_1\\
- & \Leftrightarrow ( u^{\mkern1mu 3}y + su^{\mkern1mu 2}x + t)^{\mkern1mu 2} =  (u^{\mkern1mu 2}x +r)^{\mkern1mu 3} +a_1(u^{\mkern1mu 2}x +r) +b_1 \\
-& \Leftrightarrow  u^{\mkern1mu 6}y^2 + s^2u^{\mkern1mu 4}x^2 + t^2 + 2u^{\mkern1mu 5}sxy + 2u^{\mkern1mu 3}ty + 2tsu^{\mkern1mu 2}x  
-=  u^{\mkern1mu 6}x^3 + 3ru^{\mkern1mu 4}x^2 + 3r^2 u^{\mkern1mu 2}x +r^{\mkern1mu 3} +a_1u^{\mkern1mu 2}x +a_1r +b_1 (*)\\
-\end{align*} 
-Identifying coefficients of $xy$ and $y$ with those of $y^2 = x^3 + a_2x + b_2$ yields $s=0, t= 0$ (recall that $u \neq 0$ and $ p \neq 2$).
-\begin{align*}
-(*) & \Leftrightarrow  u^{\mkern1mu 6}y^2   
-=  u^{\mkern1mu 6}x^3 + 3ru^{\mkern1mu 4}x^2 + 3r^2 u^{\mkern1mu 2}x +r^{\mkern1mu 3} +a_1u^{\mkern1mu 2}x +a_1r +b_1 
-\end{align*}
+Let $(X, Y) \in E_2$, put $X = u^2 x + r$ and $Y = u^3y+su^2x + t$.  Expanding $Y^2 = X^3 +a_2X + b_2$  and identifying coefficients of $x$ and $y$ with those of $E_1$ yields $s=0, t= 0$ (recall that $u \neq 0$ and $ p \neq 2$).
 Then, identifying the coefficient of $x^2$ with the short equation of $E_2$ yields $r=0$ (here we use $p \neq 3$).
-Thus $\phi(x,y) = (u^2x,u^3y)$.
-We conclude with the following computations that will be used in the sequel.
+%\begin{align*}
+%&y^2 = x^3 + a_1x + b_1\\
+% & \Leftrightarrow ( u^{\mkern1mu 3}y + su^{\mkern1mu 2}x + t)^{\mkern1mu 2} =  (u^{\mkern1mu 2}x +r)^{\mkern1mu 3} +a_1(u^{\mkern1mu 2}x +r) +b_1 \\
+%& \Leftrightarrow  u^{\mkern1mu 6}y^2 + s^2u^{\mkern1mu 4}x^2 + t^2 + 2u^{\mkern1mu 5}sxy + 2u^{\mkern1mu 3}ty + 2tsu^{\mkern1mu 2}x  
+%=  u^{\mkern1mu 6}x^3 + 3ru^{\mkern1mu 4}x^2 + 3r^2 u^{\mkern1mu 2}x +r^{\mkern1mu 3} +a_1u^{\mkern1mu 2}x +a_1r +b_1 (*)\\
+%\end{align*} 
+%Identifying coefficients of $xy$ and $y$ with those of $y^2 = x^3 + a_2x + b_2$ yields $s=0, t= 0$ (recall that $u \neq 0$ and $ p \neq 2$).
+%\begin{align*}
+%(*) & \Leftrightarrow  u^{\mkern1mu 6}y^2   
+%=  u^{\mkern1mu 6}x^3 + 3ru^{\mkern1mu 4}x^2 + 3r^2 u^{\mkern1mu 2}x +r^{\mkern1mu 3} +a_1u^{\mkern1mu 2}x +a_1r +b_1 
+%\end{align*}
+% Then, identifying the coefficient of $x^2$ with the short equation of $E_2$ yields $r=0$ (here we use $p \neq 3$).
+%We conclude with the following computations that will be used in the sequel.
+Let $(x, y) \in E_1$, put $ X = u^2 x, Y = u^3 y \Leftrightarrow x = \frac{X}{u^2}, y = \frac{Y}{u^3}$ 
 \begin{align*}
- &u^{\mkern1mu 6}y^2   
-=  u^{\mkern1mu 6}x^3 +a_1u^{\mkern1mu 2}x  +b_1 \\
-& \Leftrightarrow  y^2   
-=  x^3 +\frac{a_1}{u^{\mkern1mu 4}}x  + \frac{b_1}{u^6} \\
+ &y^2   
+=  x^3 +a_1x  +b_1 \\
+& \Leftrightarrow  Y^2   
+=  X^3 + a_1u^4 X  + b_1u^6 \\
 & \Leftrightarrow
-\frac{a_1}{u^{\mkern1mu 4}} = a_2 , \; \;  \frac{b_1}{u^6}=b_2 \mkern50mu(**)
+a_1 u^4 = a_2 , \; \;  b_1 u^6=b_2 \mkern50mu(**)
 \end{align*}
 \end{proof}
 
@@ -166,7 +167,7 @@ Let $E/\F_q$ be an elliptic curve in short Weierstrass equation $y^2 = x^3+ax+b$
 Recall that $q = p^n$ and $p \geq 5$, so it is possible to write such an equation for $E$. 
 
 \begin{definition}
-Le $E/\F_q$ be an elliptic curve.
+Let $E/\F_q$ be an elliptic curve.
 A \textsl{twist of $E$} is an elliptic curve $E_t/\F_q$ such that there is a geometric isomorphism $\phi/\overline{\F_q}$ of elliptic curves $\phi : E \simeq E_t$.
 A twist $E_t$ of $E$ is \textsl{trivial} if there exists an isomorphism $\psi/\F_q : E \to E_t$ of elliptic curves. 
 \end{definition}
@@ -182,10 +183,10 @@ We did not specify that $E_d$ is non trivial.
 Actually, let $\delta$ be a square root of $d$ in $\overline{\F_q}$ i.e. $\delta^2 = d$, then
 \begin{align*}
 \phi : E & \to E_d\\
-      (x,y)& \mapsto \big(\frac{x}{d},\frac{y}{d\delta}\big)
+      (x,y)& \mapsto (dx,d\delta y)
 \end{align*}
 is a geometric isomorphism. 
-It matches relations (**) with $a_1=a, b_1=b, a_2 = ad^2, b_2=bd^3$ and $d = \frac{1}{u^2}$.
+%It matches relations (**) with $a_1=a, b_1=b, a_2 = ad^2, b_2=bd^3$ and $d = \frac{1}{u^2}$.
 \end{remark}
 
 \begin{proposition}\label{prop:trivialtwist}
@@ -198,13 +199,13 @@ $(\Rightarrow)$ Assume that there exists a rational isomorphism $\psi$ from $E$ 
 According to Proposition \ref{prop:auto}
 \[ \exists u \in \F_q^*, \mkern4mu \psi(x,y) = (u^2x,u^3y) \]
 
-According to (**), $\frac{a}{u^4} = ad^2$ and $\frac{b}{u^6} = bd^3$.
+According to (**), $au^4 = ad^2$ and $bu^6 = bd^3$.
 The assumption about $j(E)$ is equivalent to $a,b \neq 0$.
-Thus $\frac{1}{u^4} = d^2$, $\frac{1}{u^6} = d^3$ and $d = \frac{d^3}{d^2} = \frac{1}{u^2} \in (\F_q^*)^2$.
+Thus $u^4 = d^2$, $u^6 = d^3$ and $d = \frac{d^3}{d^2} = u^2 \in (\F_q^*)^2$.
 
 $(\Leftarrow)$ Conversely, let $\delta \in \F_q^*$ such that $\delta^2 = d$.
 Then  a rational isomorphism from $E$ to $E_d$ is
-\[ \psi(x,y) = \big(\frac{x}{d},\frac{y}{d\delta}\big) \]
+\[ \psi(x,y) = (d x, d\delta y) \]
 \end{proof}
 
 
@@ -215,17 +216,17 @@ Then a twist $E_t/\F_q$ of $E/\F_q$ is either trivial or isomorphic over $\F_q$ 
 \begin{proof}
 Assume that $E_t/\F_q$ is a non trivial twist of $E/\F_q$ with isomorphism $\phi : E \to E_t$ given by $\phi(x,y) = (u^2x,u^3y)$, $u \in \overline{\F_q}$, $u \notin \F_q$.
 Let $E_t : y^2 = x^3 +a_tx+b_t$, $a_t,b_t \in \F_q$, thus (**) yields
-\[ a_t = \frac{a}{u^4}, b_t = \frac{b}{u^6} \]
-Then $u^2 = \frac{ba_t}{ab_t} \in \F_q$, i.e. $u \notin \F_q$ but $u^2 \in \F_q$.
+\[ a_t = a u^4, b_t = b u^6 \]
+Then $u^2 = \frac{ab_t}{ba_t} \in \F_q$, i.e. $u \notin \F_q$ but $u^2 \in \F_q$.
 This means that $u \in \F_{q^2} \backslash \F_q$.
-Let $d := \frac{1}{u^2}$, then $a_t = d^2a, b_t = d^3b$ and $\phi(x,y) = \big(\frac{x}{d},\frac{uy}{d} \big)$ gives an isomorphism.
+Let $d := u^2$, then $a_t = d^2a, b_t = d^3b$ and $\phi(x,y) = \big(xd, d u y)$ gives an isomorphism.
 \end{proof}
 
 
 \noindent \begin{remark}
 Proposition \ref{prop:trivialtwist} is wrong if $j(E)  \in \{ 0; 1728 \}$.
 For example, let $p=q=3$, $E : y^2 = x^3 + x + 1$ and $d = 2$.
-In this case, $E$ is isomorphic to $E_d : y^2 = x^3+x+2$  with $\psi$ given by constants $(u,r,s,t) = (2,2,0,0)$.
+In this case, $E$ is isomorphic to $E_d : y^2 = x^3+x+2$  with $\psi$ given by constants $(u,r,s,t) = (2,1,0,0)$.
 So $E_d$ is a trivial twist of $E$ but $d$ is non square modulo $3$.
 Note that the general definition of $j(E)$ when $p=3$ gives here $j(E) = 0$.
 \end{remark}
@@ -260,13 +261,12 @@ Each curve gets one point.
 Then $y^2 = f(x)$ has two solutions.
 Since $d$ is non square, $df(x)$ is non square and $y^2 = df(x)$ has no solution in $\F_q$.
 So $E$ gets two points and $E_d$ zero.
-\item  Let $x \in \F_q$ such that $f(x) \notin (\F_q^*)^2$.
+\item  Let $x \in \F_q$ such that $f(x) \in \F_q^* \backslash (\F_q^*)^2$.
 Then $df(x) \in (\F_q^*)^2$ thus $y^2 = df(x)$ has two solutions in $\F_q$ giving rise to two points.
 $E_d$ and $E$ gets zero point.
 \end{itemize}
 Let $E_a(\F_q) = E(\F_q) \backslash \lbrace \mathcal{O}_E \rbrace$ be the affine part of $E$ and $E_{d,a}(\F_q) = E_d(\F_q) \backslash \lbrace \mathcal{O}_{E_d} \rbrace$ be the affine part of $E_d$.
-Each $x \in \F_q$ contributes for $2$ points in $E_a(\F_q) \cup E_{d,a}(\F_q)$, note that $E_a(\F_q) \cap E_{a,d}(\F_q) =\emptyset $.
-Counting points at infinity once for each curve yields $(\dagger)$.
+$$ \sharp E_a(\F_q) + \sharp E_{d, a}(\F_q) = 2 q $$
 \end{enumerate}
 \end{proof}
 
@@ -328,8 +328,8 @@ Note that $\hat{Q}_i=\frac{n_i}{p_i}Q_i$ has order $p_i$.
 Mallory computes $\hat{B}_i=\frac{n_i}{p_i}B_i$, so that $\hat{B}_i =  \verb|k|.\hat{Q}_i$.
 Mallory solves this DLP in the group \textless$\hat{Q}_i$\textgreater~ of order $p_i$, thus recovers \verb|k| modulo $p_i$. 
 \item Iterating this process over various prime factors $p_i$ of $n_i$, for various $n_i$ on selected $\tilde{E}_i$ gives \verb|k| modulo many primes.
-By means of the CRT, Mallory recovers \verb|k| modulo \textbf{the product} of the $p_i$'s.
-If \verb|k| is known to be a, say, $2^{256}$ bits key and the product of the $p_i$ is greater than $2^{256}$ then Mallory actually recovered  \verb|k|.
+By means of the CRT, Mallory recovers \verb|k| modulo \textbf{the product} of the distinct  $p_i$'s.
+If \verb|k| is known to be a, say, $256$ bits key and the product of the $p_i$ is greater than $2^{256}$ then Mallory actually recovered  \verb|k|.
 \end{enumerate}
 
 \begin{remark}
@@ -352,7 +352,7 @@ The full code is available in \verb|FastInvalidAttack.py|, containing some more 
 \begin{itemize}
 \item You are given some ECDH challenge, assume moreover that the curve $E$ is in short Weierstrass form.
 \item The implementation on Bob's side does not check whether the user passes a point actually lying on $E$.
-\item If the challenge uses two coordinates to compute on $E$, one may try a Small Subgroup Attack.
+\item If the challenge uses two coordinates to compute on $E$, one may try a Invalid Curve Attack.
 So one may choose $x$ such that it lifts as $Q_i=(x,y)$ of smooth order on a weak curve $E_i$.
 This is not the situation we are interested in.
 \item If the challenge uses single-coordinate to compute on $E$ (with some sort of Montgomery scalar multiplication) this may be an Invalid Curve Attack restricting the choice of the weak $E_i$ to the quadratic twist $E_d$.
@@ -387,7 +387,7 @@ Since $n_0 \times n_1 \geq \sharp{}E(\F_q)$, Mallory  actually recovered \verb|k
 \end{enumerate}
 
 \begin{remark}
-Note that points 2. and 3. above are usually done in Invalid Curve Attack write-ups in $E_d(\F_{q^2})$, thus the DLP involving $G_0$ is solved over $\F_{q^2}$ implying a significant slow down of the attack.
+Note that points 2. and 3. above are usually done in Invalid Curve Attack write-ups in $E(\F_{q^2})$, thus the DLP involving $G_0$ is solved over $\F_{q^2}$ implying a significant slow down of the attack.
 If the challenge has to be solved under some time constraints, this could be an hindering.
 \end{remark}
 

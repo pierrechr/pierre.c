@@ -101,7 +101,7 @@ Soit
 \chi : \; \F_q &\longrightarrow \{-1,0,1\}\\
 y &\longmapsto
 \begin{cases}
--1 & \text{si } y \notin (\F_q^\times)^2,\\
+-1 & \text{si } y \in \F_q^\times \backslash (\F_q^\times)^2,\\
 0  & \text{si } y = 0,\\
 1  & \text{si } y \in (\F_q^\times)^2.
 \end{cases}
@@ -122,7 +122,7 @@ De plus  $\F_q^\times$ est cyclique et
 \psi :  \; \F_q^\times & \longrightarrow (\F_q^\times)^2\\
  x & \longmapsto x^2
 \end{align*}
-a pour noyau  $\Ker(\psi) = \{x \in \F_q^\times \mid x^2 = 1\} = \{\pm 1\} $ ( car $ q > 2$ ).
+a pour noyau  $\Ker(\psi) = \{x \in \F_q^\times \mid x^2 = 1\} = \{\pm 1\} $ ( car $ p > 2$ ).
 Donc $\left|(\F_q^\times)^2\right| = \frac{q-1}{2}$ et $(\F_q^\times)^2$ est l'unique sous-groupe d'ordre $\frac{q-1}{2}$ de  $\F_q^\times = \langle \alpha \rangle$, i.e. $(\F_q^\times)^2 = \langle \alpha^2 \rangle$.
 
 \begin{proposition}
@@ -162,7 +162,7 @@ du groupe cyclique $\F_q^\times$, c’est-à-dire $y \in (\F_q^\times)^2.$
 \]
 
 
-\begin{proposition}
+\begin{proposition} $\forall i \in \N - \lbrace 0 \rbrace$
 \[
 \sum_{x \in \F_q} x^i =
 \begin{cases}
@@ -212,7 +212,7 @@ La discussion précédente fournit
 \begin{proposition}
 Pour tout \(r \in \mathbb{N}\), en notant \(A_{p^r}\) le coefficient de \(x^{p^r-1}\) dans\(f(x)^{\frac{p^r-1}{2}}\), on a 
 \[
-A_{p^{r+1}} = A_{p^r}\cdot A_p
+A_{p^{r+1}} = A_{p^r}\cdot (A_p)^{p^r}
 \]
 \end{proposition}
 
@@ -453,7 +453,7 @@ On recopie le résultat principal de \cite{Auer-Top}.
 \vspace*{.4cm}
 \begin{thm}
 Soit \(E/\F_q\) une courbe elliptique.
-On note \(q = r^2\), \(r \in \mathbb{N}\), si \(q\) est un carré.
+On note \(q = r^2\), \(r \in \mathbb{N}\) $r \equiv 1  \mod 4$, si \(q\) est un carré.
 \[
 E \sim_{\F_q} E_\lambda, \quad \lambda \in \F_q
 \quad \Longleftrightarrow \quad
@@ -675,11 +675,11 @@ défini une courbe elliptique appelée \emph{twist quadratique} de $E$ par $\alp
 y^2 = x^3 + \alpha a x^2 + \alpha^2 b x + \alpha^3 c$
 par
 \[
-\varphi(x,y) = \left(\dfrac{x}{\alpha},\dfrac{y}{\alpha^2}\right)
+\varphi(x,y) = \left(\alpha x, \alpha^2 y\right)
 \]
-Notons que $\varphi$ est un isomorphisme de courbes algébriques mais pas un isomorphisme de courbes elliptiques.
+Notons que $\varphi$ est un isomorphisme de courbes algébriques et un isomorphisme de courbes elliptiques.
 \item Le twist est trivial si et seulement si on a un isomorphisme $k$-rationnel de courbes elliptiques $E \simeq_k E^{(\alpha)}$.
-\item Soit $E/\F_q$ et $\alpha \notin (\F_q^\times)^2$ alors $|E(\F_q)| + |E^{(\alpha)}(\F_q)| = q + 2$.
+\item Soit $E/\F_q$ et $\alpha \notin (\F_q^\times)^2$ alors $|E(\F_q)| + |E^{(\alpha)}(\F_q)| = 2 q + 2$.
 \end{enumerate}
 \end{remark}
 
@@ -687,12 +687,12 @@ Notons que $\varphi$ est un isomorphisme de courbes algébriques mais pas un iso
 Soit $E/k$ une courbe elliptique et $\alpha \in k^{\times} \setminus (k^\times)^2$.
 \[
 E \simeq E^{(\alpha)} \;\Longrightarrow\;
-j(E)=1728 \quad\text{et}\quad k(\alpha)=k(\sqrt{-1})
+j(E)=1728 \quad\text{et}\quad k(\sqrt{\alpha})=k(\sqrt{-1})
 \]
 \end{proposition}
 
 \begin{preuve}
-\noindent On suppose ici que $k=p\ge 5$ bien que le résultat reste vrai pour $p=3$.
+\noindent On suppose ici que $p\ge 5$ bien que le résultat reste vrai pour $p=3$.
 Cette restriction permet de donner un modèle de $E/k$ sous forme de Weierstrass courte, ce qui simplifie l’expression de $j(E)$ et donc la preuve ci-dessous. 
 Les formules pour $p=3$ sont disponibles dans \cite{Silverman:EC} Appendix A.
 
@@ -1375,7 +1375,7 @@ on a par un long calcul à partir des règles de calcul de l'addition sur $E$
 \noindent Donc, pour tout $Q \neq P_\alpha,\; b(Q,P_\alpha) \equiv f_{P_\alpha}(Q) \mod{(\mathbb{F}_p^\times)^2}$.
 De même pour $P_\beta$ et $P_\gamma$.
 On a donc la caractérisation
-\[Q \in 2E(\mathbb{F}_p) \Leftrightarrow \forall P \in E[2], \quad b(Q,P) \equiv 0\]
+\[Q \in 2E(\mathbb{F}_p) \Leftrightarrow \forall P \in E[2], \quad b(Q,P) \equiv 1\]
 
 
 \noindent Ainsi,
@@ -1383,9 +1383,9 @@ On a donc la caractérisation
 P_\gamma = (\gamma,0) \in 2E(\mathbb{F}_p)
 \iff
 \begin{cases}
-b(P_\gamma,P_\alpha) \equiv 0, \\
-b(P_\gamma,P_\beta) \equiv 0, \\
-b(P_\gamma,P_\gamma) \equiv 0.
+b(P_\gamma,P_\alpha) \equiv 1, \\
+b(P_\gamma,P_\beta) \equiv 1, \\
+b(P_\gamma,P_\gamma) \equiv 1.
 \end{cases}
 \]
 
